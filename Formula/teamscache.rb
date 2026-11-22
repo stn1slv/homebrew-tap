@@ -5,21 +5,21 @@
 class Teamscache < Formula
   desc "Read the local Microsoft Teams message cache from the command line or over MCP"
   homepage "https://github.com/stn1slv/teamscache"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.3/teamscache_Darwin_x86_64.tar.gz"
-      sha256 "ba3336955a0ffcbe143ef2f71a74f02c88c7dc13956df330527992076972d7dd"
+      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.4/teamscache_Darwin_x86_64.tar.gz"
+      sha256 "ed4ca815f84899eefda42e71a0a295dc5ff60c4f82a52cefe1ebbbd62f0605fa"
 
       define_method(:install) do
         bin.install "teamscache"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.3/teamscache_Darwin_arm64.tar.gz"
-      sha256 "8f9378f92fb2b2f87f095c043c480855e421910717b0bb72e5694da5a0bb0378"
+      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.4/teamscache_Darwin_arm64.tar.gz"
+      sha256 "edd2887e8fb9555e490260a0d8a6dd9838ca1b6c5395d1744866ba1d9ff4439c"
 
       define_method(:install) do
         bin.install "teamscache"
@@ -29,15 +29,15 @@ class Teamscache < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.3/teamscache_Linux_x86_64.tar.gz"
-      sha256 "1d8783e426ca11a4affa675a321b5fc149be2719936a3655541b6bf7450a363b"
+      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.4/teamscache_Linux_x86_64.tar.gz"
+      sha256 "ed65e9d674ff9330ffd530ff8da3ca73bb489511a61d450ee404b21687ba7d23"
       define_method(:install) do
         bin.install "teamscache"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.3/teamscache_Linux_arm64.tar.gz"
-      sha256 "71835d7d97b3b6d9850d810a209631510c440295edb1c8ff38d928bef9606315"
+      url "https://github.com/stn1slv/teamscache/releases/download/v0.1.4/teamscache_Linux_arm64.tar.gz"
+      sha256 "30aa398d264bf45367b79d2ff0da890c250bfb70a588bfa93df57d8f07d2f676"
       define_method(:install) do
         bin.install "teamscache"
       end
