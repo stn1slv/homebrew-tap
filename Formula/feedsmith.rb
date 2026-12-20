@@ -6,8 +6,8 @@ class Feedsmith < Formula
 
   desc "Generate Atom feeds for blogs that publish no official feed"
   homepage "https://github.com/stn1slv/feedsmith"
-  url "https://github.com/stn1slv/feedsmith/archive/refs/tags/v0.5.5.tar.gz"
-  sha256 "5d53f7b6cd9c27dc0362d4d24d0cecf309429bb4b5c60a9f5ab688963e96b541"
+  url "https://github.com/stn1slv/feedsmith/archive/refs/tags/v0.5.6.tar.gz"
+  sha256 "cdd00bc64e65a63143455e05d1f398963d44c237ab439ba8a0803accaa88d177"
   license "MIT"
 
   depends_on "rust" => :build # pydantic-core is a Rust extension, built from sdist
