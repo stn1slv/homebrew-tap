@@ -12,7 +12,7 @@ class Feedsmith < Formula
 
   depends_on "rust" => :build # pydantic-core is a Rust extension, built from sdist
   depends_on "libyaml" # pyyaml C extension
-  depends_on "python@3.13"
+  depends_on "python@3.14"
 
   uses_from_macos "libxml2" # lxml (via feedgen)
   uses_from_macos "libxslt"
